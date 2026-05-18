@@ -1,0 +1,41 @@
+# --- IDEs and Editor ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+
+# --- Python Environment & Dependencies ---
+venv/
+.venv/
+env/
+ENV/
+pyvenv.cfg
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Project Specific Data & Logs ---
+# 忽略整个 dataset 目录（如果里面是本地测试数据）
+dataset/
+
+# 忽略所有运行日志
+logs/
+*.log
+
+# 忽略 Qdrant 向量数据库的本地持久化数据
+qdrant_data/
+
+# 忽略运行结果或输出生成的数据
+results/
+
+# 如果你的脚本会生成临时变量、权重或缓存，也一并忽略
+.cache/
